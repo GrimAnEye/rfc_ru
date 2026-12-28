@@ -11,4 +11,9 @@
         "_vscode": true,
         "ru": true
     }
+    ,
+    "markdown.styles": [ ".vscode/style.css" ],
+    "markdown-pdf-plus.usePageStyleFromCSS": true,
+    
+
 }

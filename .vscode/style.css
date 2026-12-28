@@ -1,0 +1,18 @@
+@page{
+    size: a4;
+    margin-top: 70px;
+    margin-bottom: 70px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+body, p,li {
+    font-family: 'Fira Code', 'FiraCode', monospace !important;
+    font-variant-ligatures: none;
+    font-size: 13px;
+}
+
+ul, ol {
+    padding-left: 4ch !important;
+    list-style-position: inside !important;
+}
