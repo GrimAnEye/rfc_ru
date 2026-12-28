@@ -409,15 +409,14 @@ flowchart LR
     Biloxi[biloxi.com<br/>proxy]
     Bob[Bob's<br/>SIP Phone]
 
-    Alice e1@--> Atlanta
-    Atlanta e2@--> Biloxi
-    Biloxi e3@--> Bob
-    Bob e4@<--> Alice
+    Alice e1@-.- Atlanta
+    Atlanta e2@-.- Biloxi
+    Biloxi e3@-.- Bob
 
-    e1@{ animate: true }
-    e2@{ animate: true }
-    e3@{ animate: true }
-    e4@{ animate: true }
+    Alice e4@-.- Bob
+
+    classDef animatedLine stroke-dasharray: 9\,5,stroke-dashoffset: 100,animation: dash 3s linear infinite alternate
+    class e1,e2,e3,e4 animatedLine
 ```
 
 ```mermaid
