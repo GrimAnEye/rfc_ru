@@ -1,7 +1,7 @@
-# how
-ollama create <modelname> -f .\Modelfile.<role>
+# Создание контейнера с моделью переводчиком
+ollama create translate_rfc -f .\Modelfile.translate_rfc
 
-# clean
+# Последующая очистка специфичных для модели символов
 regex:
 * `[^\x00-\x7Fа-яА-ЯёЁ]`
 * `[«»„“”—–…]`

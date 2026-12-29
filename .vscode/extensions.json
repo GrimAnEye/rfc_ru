@@ -1,5 +1,7 @@
 {
     "recommendations": [
-        "tom-latham.markdown-pdf-plus"
+        "tom-latham.markdown-pdf-plus",
+        "streetsidesoftware.code-spell-checker",
+        "streetsidesoftware.code-spell-checker-russian"
     ]
 }

@@ -10,10 +10,9 @@
         "_os": true,
         "_vscode": true,
         "ru": true
-    }
-    ,
+    },
     "markdown.styles": [ ".vscode/style.css" ],
     "markdown-pdf-plus.usePageStyleFromCSS": true,
-    
-
+    "cSpell.enabled": true,
+    "cSpell.language": "en,ru-RU"
 }
